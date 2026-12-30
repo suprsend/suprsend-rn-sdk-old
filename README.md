@@ -2,7 +2,23 @@
 
 Suprsend SDK for React Native Applications
 
-Refer full documentation [here](https://docs.suprsend.com/docs/react-native)
+> 🚧 **This SDK (2.x) is deprecated. Migrate to v3**
+>
+> v3 of the SuprSend React Native SDK is in [suprsend-rn-sdk](https://github.com/suprsend/suprsend-rn-sdk). It uses the same package: upgrade `@suprsend/react-native-sdk` to `^3.0.0`. In v3, authentication uses a public key and signed user token instead of workspace key-secret, the SDK is configured once from JavaScript instead of native code, and every method returns a `Promise` with the API response.
+>
+> - For migrating to v3 from 2.x, follow this [guide](https://github.com/suprsend/suprsend-rn-sdk/blob/main/docs/MIGRATION_FROM_V2.md)
+> - Refer the v3 SDK [documentation](https://github.com/suprsend/suprsend-rn-sdk#readme)
+
+## Documentation
+
+Full documentation for this SDK (2.x) is in the [docs](docs) folder:
+
+- [Android Integration](docs/ANDROID_INTEGRATION.md)
+- [iOS Integration](docs/IOS_INTEGRATION.md)
+- [Manage Users](docs/MANAGE_USERS.md)
+- [Sync Events](docs/EVENTS.md)
+- [Android Push (FCM)](docs/ANDROID_PUSH_SETUP.md)
+- [iOS Push Setup](docs/IOS_PUSH_SETUP.md)
 
 ## Android Setup
 
@@ -70,7 +86,7 @@ npm install @suprsend/react-native-sdk
 ```
 
 #### Step 2. Adding swift support and Bridge header
-Our iOS SDK is written in swift language so it's necessary to add swift support in React native project as react native uses Objective-C for iOS. This is just a [few steps process](https://docs.suprsend.com/docs/swift-modules-support).
+Our iOS SDK is written in swift language so it's necessary to add swift support in React native project as react native uses Objective-C for iOS. This is just a [few steps process](docs/IOS_INTEGRATION.md#2-adding-swift-support-and-bridge-header).
 
 #### Step 3. Changes in PodFile and Run pod Install
 SuprSend sdk needs iOS platform version of 13 or above, so check it inside PodFile and change if its less than 13.0 and then run **pod install**  from inside iOS folder.
